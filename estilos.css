@@ -1,0 +1,17 @@
+input {
+    margin-bottom: 10px;
+}
+
+label{
+    margin-top: 10px;
+}
+form {
+    background-color: antiquewhite;
+}
+/* button {
+    background-color: cadetblue;
+} */
+
+color {
+    background-color: cornflowerblue;
+}
